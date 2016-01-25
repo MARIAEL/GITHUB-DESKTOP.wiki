@@ -10,4 +10,11 @@ Para ello abrimos el aplicativo de github desktop
 
 Creamos una carpeta  
 
-![](http://grabilla.com/06119-f477bf13-4e0b-4c45-bac5-0bbbb6255890.png)
+![](http://grabilla.com/06119-f477bf13-4e0b-4c45-bac5-0bbbb6255890.png)  
+
+Click en **Create Repository**  
+
+
+
+Si vamos a la carpeta que nos ha creado en C:\Bitnami\meanstack-3.2.1-0\apps veremos que tenemos la nueva carpeta  
+
