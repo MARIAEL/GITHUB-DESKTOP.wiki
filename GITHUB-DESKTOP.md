@@ -34,11 +34,13 @@ Vamos al entorno gráfico y comprobamos que nos ha instalado todo el contenido n
 
 ![](http://grabilla.com/06119-4cee60c1-3243-4038-afc9-d45701dce358.png)  
 
-También podemos llegar a esta carpeta haciendo btn dr sobre la carpeta zapatos **open in explorer** desde github desktop  
+También podemos llegar a esta carpeta haciendo btn dr sobre la carpeta zapatos **open in explorer** desde github desktop.  
 
 Ahora pulsaremos la opción **publish** que nos aparece en el margen superior derecho.  
 
 ![](http://grabilla.com/06119-0ac61a1f-102c-4c43-8517-4cc3e24c710f.png)
+
+![](http://grabilla.com/06119-e78e649b-5846-40b2-97c3-abcb35397f8d.png)  
 
 
 
