@@ -52,4 +52,8 @@ Ahora sincronizar
 
 El siguiente paso sería arrastrar la carpeta **zapatos** hasta **Sublime text**  
 
-![](http://grabilla.com/06119-2cba50be-d110-47cd-a1ed-e920df42609d.png)
+![](http://grabilla.com/06119-2cba50be-d110-47cd-a1ed-e920df42609d.png)  
+
+Ahora arrancamos el servidor desde el terminal de Bitnami y ya podemos empezar a trabajar en nuestro proyecto.  
+
+![](http://grabilla.com/06119-4fb638e6-b25e-4ea8-9489-7d7e792a5b52.png)
