@@ -56,4 +56,8 @@ El siguiente paso sería arrastrar la carpeta **zapatos** hasta **Sublime text**
 
 Ahora arrancamos el servidor desde el terminal de Bitnami y ya podemos empezar a trabajar en nuestro proyecto.  
 
-![](http://grabilla.com/06119-4fb638e6-b25e-4ea8-9489-7d7e792a5b52.png)
+![](http://grabilla.com/06119-4fb638e6-b25e-4ea8-9489-7d7e792a5b52.png)  
+
+Si cuando lo visualizamos en el navegador vemos que nos falta bootstrap  
+
+![](http://grabilla.com/06119-600344c5-8c66-4868-a98a-c5dfdbaef5cc.png)
