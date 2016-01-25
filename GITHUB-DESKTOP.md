@@ -40,7 +40,7 @@ Ahora pulsaremos la opción **publish** que nos aparece en el margen superior de
 
 ![](http://grabilla.com/06119-0ac61a1f-102c-4c43-8517-4cc3e24c710f.png)
 
-![](http://grabilla.com/06119-e78e649b-5846-40b2-97c3-abcb35397f8d.png)  
+![](http://grabilla.com/06119-cfb735af-da75-4a32-a7bb-3f7cc494e62d.png)  
 
 
 
