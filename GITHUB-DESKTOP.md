@@ -14,7 +14,7 @@ Creamos una carpeta
 
 Click en **Create Repository**  
 
-
+![](http://grabilla.com/06119-d6581fad-2509-4345-ae02-a4b564f94aa8.png)
 
 Si vamos a la carpeta que nos ha creado en C:\Bitnami\meanstack-3.2.1-0\apps veremos que tenemos la nueva carpeta  
 
