@@ -48,7 +48,11 @@ Si pulsamos en **changes** veremos que nos ha creado la web zapatos.
 
 Ahora sincronizar  
 
-![](http://grabilla.com/06119-f0f42f54-4e8a-4249-828e-4dddc2d22626.png)
+![](http://grabilla.com/06119-f0f42f54-4e8a-4249-828e-4dddc2d22626.png)  
+
+Veremos en Github que tenemos la nueva carpeta  
+
+![](http://grabilla.com/06119-420d91a1-b3e9-4db4-adf1-f7984c0498b1.png)
 
 El siguiente paso sería arrastrar la carpeta **zapatos** hasta **Sublime text**  
 
@@ -64,5 +68,5 @@ Si cuando lo visualizamos en el navegador vemos que nos falta bootstrap hay que 
 
 Cada vez que queramos trabajar desde otro ordenador, lo primero que hay que hacer es abrir github desktop y clonar la carpeta desde github.
 
-Después tendremos que instalar las carpetas **bower** y **npm**  
+Después tendremos que instalar las carpetas **bower** y **npm**  porque estas carpetas no se suben automáticamente.  
 
