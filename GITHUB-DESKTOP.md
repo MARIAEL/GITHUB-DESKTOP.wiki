@@ -24,4 +24,8 @@ Vamos al terminal de Bitnami y vamos a la carpeta que hemos creado (zapatos)
 
 ![](http://grabilla.com/06119-75ebe3b6-4ab4-436f-801f-2bc549312887.png)  
 
-Ahora instalamos Yeoman (ver pasos en [Instalar Yeoman en Bitnami](https://github.com/MARIAEL/EC2/blob/master/Yeoman.md)
+Ahora instalamos Yeoman (ver pasos en [Instalar Yeoman en Bitnami](https://github.com/MARIAEL/EC2/blob/master/Yeoman.md))  
+
+Vamos al entorno gráfico y comprobamos que nos ha instalado todo el contenido necesario.  
+
+![](http://grabilla.com/06119-4cee60c1-3243-4038-afc9-d45701dce358.png)
