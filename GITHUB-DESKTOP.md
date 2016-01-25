@@ -42,5 +42,7 @@ Ahora pulsaremos la opción **publish** que nos aparece en el margen superior de
 
 ![](http://grabilla.com/06119-cfb735af-da75-4a32-a7bb-3f7cc494e62d.png)  
 
+Si pulsamos en **changes** veremos que nos ha creado la web zapatos.  
 
+![](http://grabilla.com/06119-bd77d8c1-5d6f-4913-9f13-df719314b8ad.png)
 
