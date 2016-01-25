@@ -46,3 +46,7 @@ Si pulsamos en **changes** veremos que nos ha creado la web zapatos.
 
 ![](http://grabilla.com/06119-bd77d8c1-5d6f-4913-9f13-df719314b8ad.png)
 
+Ahora sincronizar  
+
+![](http://grabilla.com/06119-f0f42f54-4e8a-4249-828e-4dddc2d22626.png)
+
