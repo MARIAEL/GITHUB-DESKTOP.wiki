@@ -58,6 +58,11 @@ Ahora arrancamos el servidor desde el terminal de Bitnami y ya podemos empezar a
 
 ![](http://grabilla.com/06119-4fb638e6-b25e-4ea8-9489-7d7e792a5b52.png)  
 
-Si cuando lo visualizamos en el navegador vemos que nos falta bootstrap  
+Si cuando lo visualizamos en el navegador vemos que nos falta bootstrap hay que volverlo a instalar    
 
-![](http://grabilla.com/06119-600344c5-8c66-4868-a98a-c5dfdbaef5cc.png)
+![](http://grabilla.com/06119-600344c5-8c66-4868-a98a-c5dfdbaef5cc.png)  
+
+Cada vez que queramos trabajar desde otro ordenador, lo primero que hay que hacer es abrir github desktop y clonar la carpeta desde github.
+
+Después tendremos que instalar las carpetas **bower** y **npm**  
+
