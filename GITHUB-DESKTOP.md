@@ -50,3 +50,6 @@ Ahora sincronizar
 
 ![](http://grabilla.com/06119-f0f42f54-4e8a-4249-828e-4dddc2d22626.png)
 
+El siguiente paso sería arrastrar la carpeta **zapatos** hasta **Sublime text**  
+
+![](http://grabilla.com/06119-2cba50be-d110-47cd-a1ed-e920df42609d.png)
